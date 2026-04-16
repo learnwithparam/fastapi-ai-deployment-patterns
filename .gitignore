@@ -29,3 +29,16 @@ uv.lock
 
 # Logs
 *.log
+
+# Standardized additions (appended by project setup)
+ENV/
+.env.*.local
+node_modules/
+.next/
+dist/
+build/
+.coverage
+htmlcov/
+Thumbs.db
+*.swo
+*~
